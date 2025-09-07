@@ -1,0 +1,192 @@
+/* Reset some default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+body {
+  font-family: "Orbitron", sans-serif;
+  background-color: #121212; /* dark theme */
+  color: #fff;
+  line-height: 1.6;
+  background-image: url(/assets/movies.JPG);
+  background-size: cover;
+}
+
+/* Header */
+header {
+  background: hsla(0, 0%, 0%, 0.695);
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  font-size: 1.8rem;
+  color: hsl(357, 76%, 48%);
+  letter-spacing: -2px;
+}
+
+nav a {
+  color: #fff;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #e50914;
+}
+
+/* Search Section */
+/* .container {
+  flex: 1;
+} */
+
+/* .containerwrap {
+  flex: 1;
+} */
+
+#search {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+#search input {
+  font-family: inherit;
+  padding: 10px;
+  width: 250px;
+  border: none;
+  border-radius: 5px;
+  outline: none;
+}
+
+#search button {
+  font-family: inherit;
+  padding: 10px 20px;
+  margin-left: 10px;
+  background: #e50914;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#search input:focus {
+  font-family: inherit;
+}
+
+#search button:hover {
+  background: #b00610;
+}
+
+#search h2 {
+  letter-spacing: -1px;
+}
+
+/* Results Section */
+#results {
+  padding: 20px;
+}
+
+#results h2 {
+  margin-bottom: 20px;
+  text-align: center;
+  letter-spacing: -1px;
+}
+
+#results p {
+  text-align: center;
+}
+
+#movieContainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+#movieContainer a {
+  text-decoration: underline;
+  color: #fff;
+  transition: color 0.3s;
+}
+
+#movieContainer a:hover {
+  color: #e50914;
+}
+
+.movie-card {
+  display: flex;
+  flex-direction: column;
+  background: hsla(0, 3%, 13%, 0.781);
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.movie-card img {
+  width: 100%;
+  border-radius: 10px;
+  flex: 1;
+}
+
+.movie-card h3 {
+  color: hsl(0, 0%, 100%);
+  flex: 1;
+  margin: 10px 0;
+  font-size: 1rem;
+  letter-spacing: 1px;
+}
+
+.movie-card p {
+  flex: 1;
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+
+.movie-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+.movie-link:hover .movie-card {
+  transform: scale(1.03);
+  transition: 0.3s ease;
+}
+
+.movie-details {
+  display: flex;
+  flex-direction: column;
+  font-family: inherit;
+}
+
+.movie-details img {
+  width: 300px;
+  margin-left: 25%;
+}
+
+.movie-description h2 {
+  font-family: "Orbitron", sans-serif;
+}
+
+/* Footer */
+footer {
+  background: #1f1f1f;
+  text-align: center;
+  padding: 15px;
+}

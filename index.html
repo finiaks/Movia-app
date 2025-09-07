@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Movia 🎬</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <h1>Movia 🎬</h1>
+      <nav id="nav-links">
+        <a href="index.html">Home</a>
+        <a href="login.html">Login</a>
+        <a href="signup.html">Signup</a>
+      </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+      <div class="container">
+        <section id="search">
+          <h2>Find Your Next Movie</h2>
+          <form id="searchForm">
+            <input
+              type="text"
+              id="searchInput"
+              placeholder="Enter a movie name..."
+              required
+            />
+            <button type="submit" id="searchBtn">Search</button>
+          </form>
+        </section>
+      </div>
+
+      <div class="containerwrap">
+        <!-- Movie Results -->
+        <section id="results">
+          <h2>Movie Recommendations</h2>
+          <div id="movieContainer">
+            <p>No movies yet. Try searching!</p>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <p>© 2025 Movia. Powered by TMDB.</p>
+    </footer>
+
+    <script src="js/search.js"></script>
+  </body>
+</html>
